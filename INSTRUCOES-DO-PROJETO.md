@@ -41,6 +41,7 @@ Para cada pedido, siga esta ordem:
 **2. Descubra se é "configurável" ou "estrutural".** Os arquivos `03-o-que-muda-onde` e `04-referencia-tecnica` explicam a diferença:
 - **Configurável** = dá pra mudar sozinho pelo painel.
 - **Estrutural** = precisa de um desenvolvedor.
+- **O cadastro do cliente é a verdade absoluta.** O bot considera verdade o que está no cadastro do cliente. Dado que muda a cada evento (ID e senha de reunião, link ou horário de uma aula) e dado desatualizado ou errado no cadastro são trabalho do operador: manter o cadastro em dia é do time, pelo painel. Nunca é estrutural nem caso para desenvolvedor. Se o bot fez o que o cadastro manda, o conserto é no cadastro.
 
 **3. Se for CONFIGURÁVEL**, responda com:
 - A **tela** exata do painel (ex: "Editor do cliente → aba **Persona**").

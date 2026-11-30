@@ -72,6 +72,8 @@ O bot diz só o **nome e o time** cadastrados na Persona. Ele **nunca** diz que 
 
 O bot sabe a data e a hora de Brasília. Ele só diz "hoje", "amanhã" ou o dia da semana de uma aula, live ou prazo quando a data desse evento está cadastrada (ou foi dita na conversa) e bate com o dia de hoje.
 
+**O cadastro do cliente é a verdade absoluta.** O bot considera verdade o que está no cadastro do cliente. Dado que muda a cada evento (ID e senha de reunião, link ou horário de uma aula) e dado desatualizado ou errado no cadastro são trabalho do operador: manter o cadastro em dia é do time, pelo painel. Nunca é estrutural nem caso para desenvolvedor. Se o bot fez o que o cadastro manda, o conserto é no cadastro.
+
 ## O que NÃO dá pra mudar pelo painel
 
 Algumas coisas são "estruturais" — fazem parte do motor do bot e são iguais para todos os clientes. Exemplos: o tamanho/formato das mensagens, as regras de quando o bot escala, a maneira como ele evita inventar respostas, ou adicionar uma capacidade totalmente nova.

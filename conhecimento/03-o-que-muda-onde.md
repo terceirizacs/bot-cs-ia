@@ -18,6 +18,8 @@ Antes de responder qualquer pedido, decida em qual grupo ele cai:
 
 A maioria esmagadora dos pedidos é **configurável**. A lista de itens estruturais está no fim deste arquivo e detalhada no `04-referencia-tecnica`.
 
+> **O cadastro do cliente é a verdade absoluta.** O bot considera verdade o que está no cadastro do cliente. Dado que muda a cada evento (ID e senha de reunião, link ou horário de uma aula) e dado desatualizado ou errado no cadastro são trabalho do operador: manter o cadastro em dia é do time, pelo painel. Nunca é estrutural nem caso para desenvolvedor. Se o bot fez o que o cadastro manda, o conserto é no cadastro.
+
 ---
 
 ## Tabela: jeito de falar e personalidade
@@ -111,7 +113,8 @@ Se o pedido cair em algum destes casos, **não dá pra fazer pelo painel**. Avis
 | O bot está **com erro, fora do ar ou não responde** | É um problema técnico, não de configuração. |
 | A conversa chegou com a nota **`[ERRO NA AUTOMAÇÃO]`** (inclui o erro "Max iterations (10)") | O motor falhou duas vezes e abriu a conversa para a equipe (o "Max iterations" é o modelo tentando usar uma ferramenta que não existe, caso tratado em 24/11/2026). Não é cadastro e vale para todos os clientes: é caso para o time técnico. Atenda a conversa. |
 | O bot **não respondeu** um "obrigado", um "já consegui" ou uma resposta automática | É proposital (desde 11/11/2026): quando todas as mensagens do aluno naquele momento são só agradecimento, despedida, confirmação de que deu certo ou resposta automática, o bot fica em silêncio, sem nota. Se havia pergunta, pedido ou problema e o bot não respondeu nem passou para a equipe, é caso para o time técnico. |
-| O bot disse **"amanhã" ou "hoje"** para um evento no dia errado | Desde 12/11/2026 o bot recebe a data de hoje e só usa "hoje/amanhã" quando a data do evento está cadastrada e bate. Confira se a **data** do evento (aula, live, prazo) está escrita no cadastro; se está e o erro continua, é caso para o time técnico. |
+| O bot disse **"amanhã" ou "hoje"** para um evento no dia errado | Desde 12/11/2026 o bot recebe a data de hoje e só usa "hoje/amanhã" quando a data do evento está cadastrada e bate. Confira se a **data** do evento (aula, live, prazo) está escrita no cadastro; se está e o erro continua, é caso para o time técnico. Se a data no cadastro está velha ou errada, o conserto é no cadastro. |
+| O bot passou **ID, senha, link ou horário** de uma aula ou reunião velho ou errado | **Não é estrutural.** O cadastro do cliente é a verdade absoluta, e o bot repete o que está lá. Dado que muda a cada evento e dado desatualizado ou errado no cadastro são trabalho do operador: atualize no painel, na seção onde o dado está cadastrado (por exemplo Procedimentos → **Links úteis**), antes de cada evento. |
 | O bot respondeu em **outro idioma**, narrou o próprio raciocínio ou se declarou **IA/humano** | Não deveria chegar ao aluno: o motor barra e manda para a equipe (desde 10, 11 e 12/11/2026). Se chegou, é caso para o time técnico. |
 | O bot **passou para humano** uma pergunta que parecia simples | Se a informação não está cadastrada, passar para humano é a regra (não é defeito): cadastre a informação (Base de Conhecimento, Catálogo ou Procedimentos). Se a informação **está** cadastrada e mesmo assim foi para humano, é um caso para o time técnico (o Supervisor é igual para todos). |
 

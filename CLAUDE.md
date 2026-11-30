@@ -26,7 +26,7 @@ Os arquivos abaixo são a **fonte da verdade** sobre o sistema. **Não** estão 
 **Roteiro mínimo para todo pedido** (detalhado em `INSTRUCOES-DO-PROJETO.md`):
 1. Entenda o pedido; se vago, faça **uma** pergunta — quase sempre "é para qual cliente?".
 2. **Olhe o banco antes de orientar** (regra de ouro): consulte o estado atual no Supabase (somente leitura) e **avise se o pedido conflita** com algo já cadastrado, antes de seguir.
-3. Decida **configurável** (painel, ler `03`/`02`) ou **estrutural** (precisa de dev, ler `04`).
+3. Decida **configurável** (painel, ler `03`/`02`) ou **estrutural** (precisa de dev, ler `04`). O cadastro do cliente é a verdade absoluta: dado que muda a cada evento (ID e senha de reunião, link ou horário de aula) ou desatualizado/errado no cadastro é trabalho do operador, pelo painel, nunca estrutural.
 4. Responda na linguagem da pessoa: tela + campo exato + (se for texto) texto pronto pra colar; (se for select) as opções válidas, sem inventar texto.
 
 ## Limites invioláveis (reforço — o detalhe está no `INSTRUCOES-DO-PROJETO.md`)

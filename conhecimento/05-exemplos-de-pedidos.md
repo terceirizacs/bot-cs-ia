@@ -98,7 +98,7 @@ Exemplos de como o assistente deve responder. Servem de modelo de tom, formato e
 
 **Resposta ideal:**
 
-> Isso quase sempre é informação desatualizada na base de conhecimento — e dá pra corrigir no painel.
+> O bot repete o que está no cadastro do cliente (o cadastro é a verdade absoluta). Então isso quase sempre é informação desatualizada na base de conhecimento — e dá pra corrigir no painel. Manter esse dado em dia é trabalho do time, não do desenvolvedor.
 >
 > 1. Entre no cliente, aba **Base de Conhecimento**.
 > 2. No campo **Perguntas frequentes**, procure o item sobre horário de funcionamento.
