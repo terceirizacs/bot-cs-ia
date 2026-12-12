@@ -89,5 +89,5 @@ Essas mudanças **precisam de um desenvolvedor**. O arquivo `04-referencia-tecni
 - **Escalar / handoff:** quando o bot passa a conversa pra um atendente humano.
 - **Persona:** a identidade do bot — nome, tom, jeito de falar.
 - **FAQ:** lista de perguntas frequentes e suas respostas.
-- **Tool ("ferramenta"):** cada uma das 7 seções funciona como uma "ferramenta" que o bot consulta quando precisa. Se uma seção está vazia, a ferramenta fica desativada e o bot não a usa.
+- **Tool ("ferramenta"):** cada uma das 7 seções funciona como uma "ferramenta" que o bot consulta quando precisa. Se uma seção está vazia, a ferramenta fica desativada e o bot não a usa. Desde 12/12/2026, a Base de Conhecimento, o Catálogo, os Procedimentos e o Contexto do Negócio são lidos direto: o bot recebe os trechos do cadastro mais parecidos com a mensagem, copiados, sem IA no meio.
 - **Painel / frontend:** o site onde o time edita a configuração (https://tcs-ten-topaz.vercel.app).
