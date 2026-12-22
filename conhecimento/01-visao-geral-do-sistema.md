@@ -58,7 +58,7 @@ A cada mensagem do aluno, o bot escolhe uma de três coisas:
 
 1. **Responder**, com o que está cadastrado.
 2. **Passar para a equipe** (escalar), deixando uma nota privada com o motivo.
-3. **Ficar em silêncio**, quando o aluno só agradeceu, se despediu, contou que deu certo ("já consegui") ou mandou uma resposta automática. Se houver qualquer pergunta, pedido ou problema, ele responde ou passa para a equipe.
+3. **Ficar em silêncio**, quando o aluno só agradeceu, se despediu, contou que deu certo ("já consegui") ou mandou uma resposta automática. Se houver qualquer pergunta, pedido ou problema, ele responde ou passa para a equipe. **Desde 22/12/2026, o cadastro do cliente manda primeiro:** se o cadastro diz como responder a um agradecimento, uma despedida, um elogio, um aviso ("já fiz o passo") ou a uma mensagem automática de outro negócio (boas-vindas, menu, ausência, horário), o bot responde como o cadastro manda. Se o cadastro traz um texto fixo para a mensagem automática, ele envia esse texto sem acrescentar nada. O silêncio fica para quando o cadastro não diz nada para o caso ou manda não responder. Se a conversa tem risco, sofrimento, cobrança ou um assunto pendente com a equipe, valem as regras de passar para a equipe.
 
 Antes de ir ao aluno, a resposta passa por uma checagem (o "Supervisor") e por travas automáticas. Resposta em outro idioma, com texto interno do bot ou em que ele se declara IA ou humano **não é enviada**: a conversa vai para a equipe com uma nota.
 
